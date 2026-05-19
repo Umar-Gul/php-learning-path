@@ -1,0 +1,19 @@
+{
+    "name": "umar/composer-app",
+    "description": "Learning Composer and MVC",
+
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+
+    "authors": [
+        {
+            "name": "Umar-Gul",
+            "email": "gumar4852@gmail.com"
+        }
+    ],
+
+    "require": {}
+}
